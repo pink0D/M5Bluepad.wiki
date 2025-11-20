@@ -56,7 +56,7 @@ Actual electrical charateristics of DC motors may vary. Here are some guidelines
 - Normally, **stall current** of all attached motors should not exceed the **peak value** the motor driver can handle. Otherwise the motors won't even start
 - **Load current** of all attached motors should be within the driver's limitation for **continious current**
 - Current consumption is very different for 7.4V (2S battery) and 11.1V (3S battery) power supply. This means 2x motors may run stable with a 2S battery, but will cause the driver fault on 3S power supply. Sometimes 2x motors with 2S battery give more mechanical power than 1x motor with 3S power supply.
-- Typical LiPo batteries do not have specifications for discharge rating. An unrated bettery can usually provide only 0.5-1C continious discharge current, which is too low for DC motors. For stable operation, it is recommened to use **high current rated batteries** (10C and up).
+- Typical LiPo batteries do not have specifications for discharge rating. An unrated battery can usually provide only 0.5-1C continious discharge current, which is too low for DC motors. For stable operation, it is recommened to use **high current rated batteries** (10C and up).
 
 Some data on LEGO-compatible motors can be found on YouTube: 
 
