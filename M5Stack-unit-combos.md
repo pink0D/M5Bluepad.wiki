@@ -48,7 +48,7 @@ Recommended motors (2S battery, 7.4V): 2xL-Motor **or** 1x Monster Motor
 
 Recommended motors (3S battery, 11.1V): 1xL-Motor
 
-[Connecting Power Functions motors](https://github.com/pink0D/M5Bluepad/wiki/Connection-Power-Functions-motors-to-M5Stack-units)
+[Connecting Power Functions motors](https://github.com/pink0D/M5Bluepad/wiki/Wiring-motors-to-M5Stack-units)
 
 # Other recommendations
 
