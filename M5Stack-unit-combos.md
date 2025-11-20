@@ -1,7 +1,7 @@
 The table below describes some typical combinations of M5Stack units which can be used to build multi-motor RC vehicles.
 
 | Setup  | Max servos  | Max motors | Comments |
-| :---           |    :----        |    |    :----     |    :----    |
+| :---           |    :----        |   :----     |    :----    |
 | Atomic Motion Base with attached 18350 battery | 4 | 2x GeekServo Red/Blue | 3.7V supplied to servos/motors Max current (power) is limited by 18350 battery current rating |
 
 **WARNING: only Atomic Motion Base has hardware for battery protection! All other units can just measure input voltage. The code has some checks to prevent running motors, but the hardware and wireless radio will continue to take power even if the battery is discharged. Always disconnect the battery when the controller is not used!**
