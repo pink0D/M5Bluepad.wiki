@@ -38,7 +38,7 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 | Motor type | Max connected motors | Voltage | Max current |
 | :--- | :--- | :--- | :--- |
 | Servo (grove port on Atom Lite) | 1x | 5V | 0.5A (continious) |
-| DC motor (attached to PF-cable) | 1x | Up to 24V | 1.5A (continuous), 2A (peak) |
+| DC motor | 1x | Up to 24V | 1.5A (continuous), 2A (peak) |
 
 **This setup has no hardware battery protection.** 
 
@@ -47,6 +47,8 @@ Multiple Power Functions motors can be connected to the driver's output, but the
 Recommended motors (2S battery, 7.4V): 2xL-Motor **or** 1x Monster Motor
 
 Recommended motors (3S battery, 11.1V): 1xL-Motor
+
+[Connecting Power Functions motors](https://github.com/pink0D/M5Bluepad/wiki/Connection-Power-Functions-motors-to-M5Stack-units)
 
 # Other recommendations
 
