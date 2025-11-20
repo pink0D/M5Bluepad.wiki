@@ -31,7 +31,7 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 
 5V power supply is common for Atom Lite, Atomic Base, Unit 8Servo and has a total 2.4A (continuous) / 5A (peak) current limit. High power consuption can affect the stability of the controller itself.
 
-# Atom Lite + HDrive Base + External battery
+# Atom Lite + Atomic HDriver Base + External battery
 
 <a href='https://postimg.cc/kVfRLcym' target='_blank'><img src='https://i.postimg.cc/kVfRLcym/IMG-1678.jpg' alt='IMG-1678'></a>
 
