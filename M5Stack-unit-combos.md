@@ -33,6 +33,8 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 
 # Atom Lite + HDrive Base + External battery
 
+<a href='https://postimg.cc/kVfRLcym' target='_blank'><img src='https://i.postimg.cc/kVfRLcym/IMG-1678.jpg' alt='IMG-1678'></a>
+
 | Motor type | Max connected motors | Voltage | Max current |
 | :--- | :--- | :--- | :--- |
 | Servo (grove port on Atom Lite) | 1x | 5V | 0.5A (continious) |
@@ -42,7 +44,7 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 
 Multiple Power Functions motors can be connected to the driver's output, but they will share a common control channel. 
 
-Recommended motors (2S battery, 7.4V): 2xL-Motor *or* 1x Monster Motor
+Recommended motors (2S battery, 7.4V): 2xL-Motor **or** 1x Monster Motor
 
 Recommended motors (3S battery, 11.1V): 1xL-Motor
 
