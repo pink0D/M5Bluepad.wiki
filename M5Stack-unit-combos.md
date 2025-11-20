@@ -1,10 +1,17 @@
-The table below describes some typical combinations of M5Stack units which can be used to build multi-motor RC vehicles.
+# Atomic Motion Base + Atom Lite
 
-| Setup  | Max servos  | Max motors | Comments |
-| :---           |    :----        |   :----     |    :----    |
-| Atomic Motion Base with attached 18350 battery | 4+2 | 2x GeekServo Red/Blue | 3.7V supplied to servos/motors. Max current (power) is limited by 18350 battery current rating |
+<a href="https://postimg.cc/QBHNP1GQ" target="_blank"><img src="https://i.postimg.cc/QBHNP1GQ/IMG-1619.jpg" alt="IMG-1619"></a>
+
+| Motor type | Max connected motors | Voltage | Max current |
+| :--- | :--- | :--- | :--- |
+| Servo (3-pin connectors) | 4x | 3.7V | Limitited by 18350 battery rating |
+| DC motor (2-pin connectors) | 2x | 3.7V | Limitited by 18350 battery rating |
+| Servo (grove-to-pin adapters) | 3x | 5V | 2.4A |
+
 
 **WARNING: only Atomic Motion Base has hardware for battery protection! All other units can just measure input voltage. The code has some checks to prevent running motors, but the hardware will remain powered even if the battery is discharged. Always disconnect the battery when the controller is not used!**
+
+# Other recommendations
 
 Actual electrical charateristics of DC motors may vary. Here are some guidelines to consider:
 - Normally, **stall current** of all attached motors should not exceed the **peak value** the motor driver can handle. Otherwise the motors won't even start
