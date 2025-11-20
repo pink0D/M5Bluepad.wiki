@@ -11,6 +11,7 @@
 | Servo (grove-to-pin adapters) | 3x| 5V | 2.4A |
 
 This setup has 3x grove ports, that can be used as servo outputs (2x on Atomic Base and 1x on Atom Lite).
+
 Total 9x motors can be attached and controlled. Every motor has independent control channel.
 
 # Atom Lite + Atomic Motion Base + Unit 8Servos
@@ -25,7 +26,9 @@ Total 9x motors can be attached and controlled. Every motor has independent cont
 | Servo (3-pin connectors on Unit 8Servos) | 8x | 5V | 2.4A |
 
 Port A on Atom Lite is used to connect Unit 8Servo, so only 2x grove ports on Atomic Base can be used for servo connection.
+
 Total 14x motors can be attached and controlled. Every motor has independent control channel.
+
 5V power supply is common for Atom Lite, Atomic Base, Unit 8Servo and has a total 2.4A (continuous) / 5A (peak) current limit. High power consuption can affect the stability of the controller itself.
 
 
