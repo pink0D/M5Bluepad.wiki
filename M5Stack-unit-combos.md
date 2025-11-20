@@ -38,7 +38,7 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 | Motor type | Max connected motors | Voltage | Max current |
 | :--- | :--- | :--- | :--- |
 | Servo (grove port on Atom Lite) | 1x | 5V | 0.5A (continious) |
-| DC motor | 1x | Up to 24V | 1.5A (continuous), 2A (peak) |
+| DC motor (attached to PF-cable) | 1x | Up to 24V | 1.5A (continuous), 2A (peak) |
 
 **This setup has no hardware battery protection.** 
 
