@@ -1,4 +1,4 @@
-**WARNING: only Atomic Motion Base has hardware for battery protection! All other units can just measure input voltage. The code has some checks to prevent running motors, but the hardware will remain powered even if the battery is discharged. Always disconnect the battery when the controller is not used!**
+**WARNING: only Atomic Motion Base has hardware battery protection! All other units can just measure input voltage. The code has some checks to prevent running motors, but the hardware will remain powered even if the battery is discharged. Always disconnect the battery when the controller is not used!**
 
 # Atom Lite + Atomic Motion Base
 
