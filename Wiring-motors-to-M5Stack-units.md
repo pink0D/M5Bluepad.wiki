@@ -12,7 +12,7 @@ Power Functions plug can be made from an extension cable. The motor is powered b
 
 The same steps need to be done with the battery connector. The type of the connector should match the battery's connector. Some common connector types for 2S(7.4V) and 3S (11.1V) batteries are JST, SM-2P, XT30 and T-Plug.
 
-**Be careful and review the pinout of unit you are making connection to. Wrong wire connections, short circuits (especially for batteries) can have damaging consequences!**
+**Be careful and review the pinout of unit you are making connection to. Wrong wire connections or short circuits (especially for batteries) can have damaging consequences!**
 
 # Attaching servos to grove ports
 
