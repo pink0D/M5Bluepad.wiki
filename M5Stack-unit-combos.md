@@ -31,7 +31,20 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 
 5V power supply is common for Atom Lite, Atomic Base, Unit 8Servo and has a total 2.4A (continuous) / 5A (peak) current limit. High power consuption can affect the stability of the controller itself.
 
+# Atom Lite + HDrive Base + External battery
 
+| Motor type | Max connected motors | Voltage | Max current |
+| :--- | :--- | :--- | :--- |
+| Servo (grove port on Atom Lite) | 1x | 5V | 0.5A (continious) |
+| DC motor | 1x | Up to 24V | 1.5A (continuous), 2A (peak) |
+
+**This setup has no hardware battery protection.** 
+
+Multiple Power Functions motors can be connected to the driver's output, but they will share a common control channel. 
+
+Recommended motors (2S battery, 7.4V): 2xL-Motor *or* 1x Monster Motor
+
+Recommended motors (3S battery, 11.1V): 1xL-Motor
 
 # Other recommendations
 
