@@ -23,14 +23,14 @@ Next, install ESP32 and Bluepad32 boards using the Board Manager:
 
 # Install libraries
 
-## ESP32Servo, Adafruit NeoPixel, M5Atomic-Motion
+## ESP32Servo, Adafruit NeoPixel, M5Atomic-Motion, UniversalTelegramBot
 
 The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) and [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) libraries can be installed using Library Manager:
 
 1. Navigate to Library Manager in the left sidebar
 2. Type *ESP32Servo* in the search box
 3. Install **ESP32Servo** library
-4. Repeat same steps for **Adafruit NeoPixel** and **M5Atomic-Motion** libraries
+4. Repeat same steps for **Adafruit NeoPixel**, **UniversalTelegramBot** and **M5Atomic-Motion** libraries
 5. Confirm additional dependency downloads, if asked by Arduiono IDE
 
 ![image](https://github.com/user-attachments/assets/aa6dc308-e1a6-4532-9c4a-696cb389a7f1)
