@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- |
 | Servo (3-pin connectors) | 4x | 3.7V | Limited by 18350 battery max current |
 | DC motor (2-pin connectors) | 2x | 3.7V | Limited by 18350 battery max current |
-| Servo (grove-to-pin adapters) | 3x| 5V | 2.4A |
+| Servo (grove-to-pin adapters) | 3x | 5V | 2.4A |
 
 This setup has 3x grove ports that can be used as servo outputs (2x on Atomic Base and 1x on Atom Lite).
 
