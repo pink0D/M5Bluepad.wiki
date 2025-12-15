@@ -9,6 +9,7 @@ Power Functions plug can be made from an extension cable. The motor is powered b
 
 <a href='https://postimg.cc/TLk3wf2R' target='_blank'><img src='https://i.postimg.cc/TLk3wf2R/IMG-1680.jpg' alt='IMG-1680'></a>
 <a href='https://postimg.cc/D421V2CY' target='_blank'><img src='https://i.postimg.cc/D421V2CY/IMG-1679.jpg' alt='IMG-1679'></a>
+<a href='https://postimg.cc/kVfRLcym' target='_blank'><img src='https://i.postimg.cc/kVfRLcym/IMG-1678.jpg' alt='IMG-1678'></a>
 
 # External battery
 
