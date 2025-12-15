@@ -1,6 +1,6 @@
-# Power Functions motors
+# Power Functions motor
 
-To connect a Power Functions motor to M5Stack unit (for example, to the Atomic HDriver Base) you will need to make some wire connections.
+To connect a Power Functions motor to the Atomic HDriver Base you will need to make some wire connections.
 
 The VH3.96-4P terminal (the orange plug with screw wire clips) is usually included with the M5Stack unit.
 Power Functions plug can be made from an extension cable. The motor is powered by 2x inner wires, so these wires should be slightly more in length that the outer. Strip the inner wires and fix them in the orange connector. For a more reliable electric connection, it is recommended to tin the wires before screwing them in the terminals.
