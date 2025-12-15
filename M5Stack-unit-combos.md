@@ -14,6 +14,8 @@ This setup has 3x grove ports that can be used as servo outputs (2x on Atomic Ba
 
 Total 9x motors can be attached and controlled. Every motor has independent control channel.
 
+[Sketch example](https://github.com/pink0D/M5Bluepad/blob/main/examples/AtomicLiteMotion/AtomicLiteMotion.ino)
+
 # Atom Lite + Atomic Motion Base + Unit 8Servos
 
 <a href='https://postimg.cc/d7QBRRrG' target='_blank'><img src='https://i.postimg.cc/d7QBRRrG/IMG-1677.jpg' alt='IMG-1677'></a>
@@ -30,6 +32,8 @@ Port A on Atom Lite is used to connect Unit 8Servo, so only 2x grove ports on At
 Total 14x motors can be attached and controlled. Every motor has independent control channel.
 
 5V power supply is common for Atom Lite, Atomic Base, Unit 8Servo and has a total 2.4A (continuous) / 5A (peak) current limit. High power consuption can affect the stability of the controller itself.
+
+[Sketch example](https://github.com/pink0D/M5Bluepad/blob/main/examples/Unit8Servos/Unit8Servos.ino)
 
 # Atom Lite + Atomic HDriver Base + External battery
 
@@ -48,7 +52,9 @@ Recommended motors (2S battery, 7.4V): 2xL-Motor **or** 1x Monster Motor
 
 Recommended motors (3S battery, 11.1V): 1xL-Motor
 
-[Connecting Power Functions motors](https://github.com/pink0D/M5Bluepad/wiki/Wiring-motors-to-M5Stack-units)
+[Connecting Power Functions motors](https://github.com/pink0D/M5Bluepad/wiki/Attaching-Power-Functions-motor-to-M5Stack-Atomic-HDriver-Base)
+
+[Sketch example](https://github.com/pink0D/M5Bluepad/blob/main/examples/HDriverBase/HDriverBase.ino)
 
 # Other recommendations
 
