@@ -34,3 +34,11 @@ It's possible to make a smaller version of the adapter using [Atomic DIY Proto K
 
 <a href="https://postimg.cc/LYKBbRbH" target="_blank"><img src="https://i.postimg.cc/LYKBbRbH/IMG_1747.jpg" alt="IMG_1747"></a>
 <a href="https://postimg.cc/Q9Gkysyx" target="_blank"><img src="https://i.postimg.cc/Q9Gkysyx/IMG_1748.jpg" alt="IMG_1748"></a>
+
+Generally, any ESP32 board can be used. The ESP32 chip needs to support Bluetooth Classic so it can connect to a gamepad. A list of supported chips can be found [here](https://github.com/pink0D/M5Bluepad). 
+
+[CameraBrick](https://github.com/pink0D/CameraBrick) is one of possible options. Some customization may be needed, review [ESP32CAM_ServoAdapter](https://github.com/pink0D/M5Bluepad/blob/main/examples/ESP32CAM_ServoAdapter/ESP32CAM_ServoAdapter.ino) as an example.
+
+<a href="https://postimg.cc/MnHDc9By" target="_blank"><img src="https://i.postimg.cc/MnHDc9By/IMG_1745.jpg" alt="IMG_1745"></a>
+<a href="https://postimg.cc/pmrZ9sjj" target="_blank"><img src="https://i.postimg.cc/pmrZ9sjj/IMG_1746.jpg" alt="IMG_1746"></a>
+
