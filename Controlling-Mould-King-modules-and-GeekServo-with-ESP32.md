@@ -40,5 +40,5 @@ Generally, any ESP32 board can be used. The ESP32 chip needs to support Bluetoot
 [CameraBrick](https://github.com/pink0D/CameraBrick) is one of possible options. Some customization may be needed, review [ESP32CAM_ServoAdapter](https://github.com/pink0D/M5Bluepad/blob/main/examples/ESP32CAM_ServoAdapter/ESP32CAM_ServoAdapter.ino) as an example.
 
 <a href="https://postimg.cc/MnHDc9By" target="_blank"><img src="https://i.postimg.cc/MnHDc9By/IMG_1745.jpg" alt="IMG_1745"></a>
-<a href="https://postimg.cc/pmrZ9sjj" target="_blank"><img src="https://i.postimg.cc/pmrZ9sjj/IMG_1746.jpg" alt="IMG_1746"></a>
+<a href='https://postimg.cc/VJDg73qs' target='_blank'><img src='https://i.postimg.cc/VJDg73qs/IMG-1746.jpg' alt='IMG-1746'></a>
 
