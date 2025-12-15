@@ -12,10 +12,10 @@ ESP32 boards are usually powered with a 5V power source. To eliminate the need o
 
 [**M5Stack Atomic HDriver Base**](https://docs.m5stack.com/en/atom/Atomic%20H-Driver%20Base) features a built-in voltage regulator and it also has pin holes so the assembly can be easily attached to a LEGO vehicle.
 
-A Power Functions extension cable is used to connect the power supply from the MK module. The outer wires need to be connected to the VIN and GND terminals of the HDriver Base.
+[**Grove cable**](https://docs.m5stack.com/en/accessory/cable/grove_cable)  and 
+[**Connector Grove to SERVO**](https://shop.m5stack.com/products/connector-grove-to-grove-pin-servo?variant=16804768120922) are required to connect a standard 3-wire servo to the Atom's grove port.
 
-[Grove cable](https://docs.m5stack.com/en/accessory/cable/grove_cable)  and 
-[Connector Grove to SERVO](https://shop.m5stack.com/products/connector-grove-to-grove-pin-servo?variant=16804768120922) are required to connect a standard 3-wire servo to the Atom's grove port.
+A Power Functions extension cable is used to connect the power supply from the MK module. The outer wires need to be connected to the VIN and GND terminals of the HDriver Base.
 
 <a href="https://postimg.cc/FY6x00bz" target="_blank"><img src="https://i.postimg.cc/mrL6fwtY/IMG_1738.jpg" alt="IMG_1738"></a>
 
