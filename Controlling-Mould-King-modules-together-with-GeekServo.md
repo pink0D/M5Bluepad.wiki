@@ -10,7 +10,7 @@ ESP32 boards are usually powered with a 5V power source. To eliminate the need o
 
 [**M5Stack Atom-Lite**](https://docs.m5stack.com/en/core/ATOM%20Lite) is a small ESP32 controller with Bluetooth Classic support, which is needed for gamepad connection.
 
-[**M5Stack Atomic HDriver Base**](https://docs.m5stack.com/en/atom/Atomic%20H-Driver%20Base) features a built-in voltage regulator which can be used for this purpose. It also has pin holes so the assembly can be easily attached to a LEGO vehicle.
+[**M5Stack Atomic HDriver Base**](https://docs.m5stack.com/en/atom/Atomic%20H-Driver%20Base) features a built-in voltage regulator and it also has pin holes so the assembly can be easily attached to a LEGO vehicle.
 
 A Power Functions extension cable is used to connect the power supply from the MK module. The outer wires need to be connected to the VIN and GND terminals of the HDriver Base.
 
