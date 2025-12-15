@@ -20,4 +20,9 @@ A Power Functions extension cable is used to connect the power supply from the M
 
 # Arduino IDE startup
 
+1. Install boards and libraries in Arduino IDE ([wiki](https://github.com/pink0D/M5Bluepad/wiki/Arduino-IDE-configuration))
+2. Download and install the latest release of the [MouldKingino](https://github.com/pink0D/MouldKingino/releases) library
+3. Start with uploading [TestBluepad32](https://github.com/pink0D/M5Bluepad/blob/main/examples/TestBluepad32/TestBluepad32.ino) example to test connection between your gamepad and the controller
+4. Explore the [MouldKingAdapter](https://github.com/pink0D/M5Bluepad/blob/main/examples/MouldKingAdapter/MouldKingAdapter.ino) sketch and learn how BluepadHub handles gamepad's input to control motors and servos
+
 # Alternative boards
