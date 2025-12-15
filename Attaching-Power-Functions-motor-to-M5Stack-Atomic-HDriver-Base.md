@@ -1,5 +1,7 @@
 # Power Functions motor
 
+[Sketch example](https://github.com/pink0D/M5Bluepad/blob/main/examples/HDriverBase/HDriverBase.ino)
+
 To connect a Power Functions motor to the Atomic HDriver Base you will need to make some wire connections.
 
 The VH3.96-4P terminal (the orange plug with screw wire clips) is usually included with the M5Stack unit.
