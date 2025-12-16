@@ -2,7 +2,7 @@
 
 Mould King 4.0 and 6.0 modules can be controlled either with their bundled controller or with the smartphone app via Bluetooth connection. The concept used here is to connect a bluetooth gamepad to an ESP32, which processes inputs and then acts as a controller for the Mould King module. A GeekServo can be additionally controlled by a PWM pin.
 
-<a href='https://postimg.cc/4KdBnymC' target='_blank'><img src='https://i.postimg.cc/N08VJrt0/Mould-King-M5-cover.jpg' alt='Mould-King-M5-cover'></a>
+<a href="https://postimg.cc/bGc1fvkZ" target="_blank"><img src="https://i.postimg.cc/Zq0H3Bqx/Mould_King_M5_cover.jpg" alt="Mould_King_M5_cover"></a>
 
 # Wiring
 
