@@ -17,7 +17,7 @@ ESP32 boards are usually powered with a 5V power source. To eliminate the need o
 [**Grove cable**](https://docs.m5stack.com/en/accessory/cable/grove_cable)  and 
 [**Connector Grove to SERVO**](https://shop.m5stack.com/products/connector-grove-to-grove-pin-servo?variant=16804768120922) are required to connect a standard 3-wire servo to the Atom's grove port.
 
-A Power Functions extension cable is used to connect the power supply from the MK module. The outer wires need to be connected to the VIN and GND terminals of the HDriver Base. For a more reliable electric connection, it is recommended to tin the wires before screwing them in the terminals. Using wire lugs is even more reliable so wires do not break near ensulation's end.
+A Power Functions extension cable is used to connect the power supply from the MK module. The outer wires need to be connected to the VIN and GND terminals of the HDriver Base. For a more reliable electric connection, it is recommended to use wire lugs so wires do not break near ensulation's end.
 
 <a href="https://postimg.cc/FY6x00bz" target="_blank"><img src="https://i.postimg.cc/FY6x00bz/IMG_1738.jpg" alt="IMG_1738"></a>
 <a href="https://postimg.cc/V52kRwDv" target="_blank"><img src="https://i.postimg.cc/V52kRwDv/IMG_1771.jpg" alt="IMG_1771"></a>
