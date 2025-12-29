@@ -19,7 +19,8 @@ ESP32 boards are usually powered with a 5V power source. To eliminate the need o
 
 A Power Functions extension cable is used to connect the power supply from the MK module. The outer wires need to be connected to the VIN and GND terminals of the HDriver Base.
 
-<a href="https://postimg.cc/FY6x00bz" target="_blank"><img src="https://i.postimg.cc/mrL6fwtY/IMG_1738.jpg" alt="IMG_1738"></a>
+<a href="https://postimg.cc/FY6x00bz" target="_blank"><img src="https://i.postimg.cc/FY6x00bz/IMG_1738.jpg" alt="IMG_1738"></a>
+<a href="https://postimg.cc/V52kRwDv" target="_blank"><img src="https://i.postimg.cc/V52kRwDv/IMG_1771.jpg" alt="IMG_1771"></a>
 
 <img width="400" height="304" alt="image" src="https://github.com/user-attachments/assets/19485735-9ccd-4e59-baa5-6bd10e620ac5" />
 
