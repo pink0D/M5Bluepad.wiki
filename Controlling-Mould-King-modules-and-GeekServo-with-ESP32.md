@@ -2,7 +2,7 @@
 
 Mould King 4.0 and 6.0 modules can be controlled either with their bundled controller or with the smartphone app via Bluetooth connection. The concept used here is to connect a bluetooth gamepad to an ESP32, which processes inputs and then acts as a controller for the Mould King module. A GeekServo can be additionally controlled by a PWM pin.
 
-**Known issues** This setup might not work with all Xbox controllers even if pairing with the ESP32 is successful. [Newer revisions of the Xbox controller](https://bluepad32.readthedocs.io/en/latest/supported_gamepads/) use BLE protocol so the ESP32 can't send BLE advertisements to the MK module while the gamepad is connected.
+**Known issues**: this setup might not work with all Xbox controllers even if pairing with the ESP32 is successful. [Newer revisions of the Xbox controller](https://bluepad32.readthedocs.io/en/latest/supported_gamepads/) use BLE protocol so the ESP32 can't send BLE advertisements to the MK module while the gamepad is connected.
 
 [**YouTube demo**](https://www.youtube.com/watch?v=LXuBOkmJJFU)
 
