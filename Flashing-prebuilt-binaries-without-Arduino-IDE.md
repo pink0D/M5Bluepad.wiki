@@ -14,17 +14,33 @@ Prebuilt binaries can be downloaded from [M5Bluepad releases](https://github.com
 
 # Flashing the image
 
-The image can be flashed to the controller just using a web-based [ESPWebTool](https://esptool.spacehuhn.com/).
+The image can be flashed to the controller using just a web-based [ESPWebTool](https://esptool.spacehuhn.com/).
 1. Connect the controller to the USB port on your desktop
 2. Make sure the baud rate is set to 115200 (click the settings icon under the Connect button)
-3. Click Connect and select the port which the controller is connected to
+3. Click **Connect** and select the port which the controller is connected to
 4. Leave just one row in the partition table so the configuration matches the screenshot (**the offset must be set to 0**)
-5. Select the downloaded image file and start flashing
+5. Select the downloaded image file and start flashing by clicking **Program**
 6. Reboot and reconnect the controller after flashing
 
 <img alt="image" src="https://github.com/user-attachments/assets/b6c73063-ef90-4db9-b2d2-0a2926451e8a" />
 <img alt="image" src="https://github.com/user-attachments/assets/966c241e-a8a7-452a-b591-2a1f6d96fad0" />
 <img alt="image" src="https://github.com/user-attachments/assets/efce7e5e-9d17-43cc-b79b-3f486b102d21" />
+
+# Configuration through serial terminal
+
+Configuration can be uploaded to the controller through serial port using a web-based [Serial Terminal](https://terminal.spacehuhn.com/)
+
+1. Connect the controller to the USB port on your desktop
+2. Download configuration template:
+* for HDriver-WebConfig, use [config.json](https://github.com/pink0D/M5Bluepad/blob/main/examples/WebConfig/HDriverWebConfig/config.json) from the example
+3. Using any text editor, copy all contents from the template (**including header and footer**) and edit the parameters:
+
+4. Set baud rate to 115200 in [Serial Terminal](https://terminal.spacehuhn.com/) and **Connect** to the controller
+5. Copy entire configuration file contents to the terminal's input and click **Send**
+6. You should see a messsage from the controller if the configuration was loaded successfully
+
+<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/71bdf3a5-ed5d-4890-a88a-51ff1c5621ef" />
+<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/17b308a2-5ff9-4617-9c22-2343590c95c9" />
 
 
 
