@@ -26,16 +26,31 @@ The image can be flashed to the controller using just a web-based [ESPWebTool](h
 <img alt="image" src="https://github.com/user-attachments/assets/966c241e-a8a7-452a-b591-2a1f6d96fad0" />
 <img alt="image" src="https://github.com/user-attachments/assets/efce7e5e-9d17-43cc-b79b-3f486b102d21" />
 
-# Configuration through serial terminal
+# Configuration through the serial terminal
 
 Configuration can be uploaded to the controller through serial port using a web-based [Serial Terminal](https://terminal.spacehuhn.com/)
 
 1. Connect the controller to the USB port on your desktop
 2. Download configuration template:
 * for HDriver-WebConfig, use [config.json](https://github.com/pink0D/M5Bluepad/blob/main/examples/WebConfig/HDriverWebConfig/config.json) from the example
-3. Using any text editor, copy all contents from the template (**including header and footer**) and edit the parameters:
+3. Using any text editor, copy all contents from the template (**including header and footer**) and edit the config. Below are the parameters for HDriver-WebConfig:
+| Parameter | Description |
+|---|---|
+| motorMinPWM | Minimum motor duty cycle (0-100), 25 is the default value |
+| motorInvert | Invert motor rotation (**true** or ** false**) |
+| motorBrake | Enable motor braking with left trigger (**true** or ** false**) |
+| servoMaxAngle | Max servo rotation angle in each direction (0-180), 90 is the default value for a 180-servo |
+| servoInvert | Invert servo rotation (**true** or ** false**) |
+| simpleMode | Default mode (**false**): left stick to steer, right trigger to accelerate, hold R1 or Triangle to reverse while accelerating. Simple mode (**true**): left stick up/down to control motor direction, right stick left/right to control the servo. The mode can be also swithed by pressing L2+R2 simultaneously |
+| autoPowerOn | Power on the controlled when the battery is connected (**true** or ** false**). If set to false, click M5 Atom button to wake up the controller |
+| autoPairing | Start bluetooth pairing after startup (**true** or ** false**) |
+| wifiSSID | WiFi connection SSID |
+| wifiPassword | WiFi connection password |
+| botToken | Telegram bot token for sending notifications if the battery is left connected after 30 minutes. This function is unstable - **always disconnect the battery if the controller is not used!** |
+| chatId | Telegram chat id ([read more about creating Telegram bots](https://randomnerdtutorials.com/telegram-esp32-motion-detection-arduino/)) |
+| deviceName | Device name to be used in Telegram notifications |
 
-4. Set baud rate to 115200 in [Serial Terminal](https://terminal.spacehuhn.com/) and **Connect** to the controller
+4. Set the baud rate to 115200 in [Serial Terminal](https://terminal.spacehuhn.com/) and **Connect** to the controller
 5. Copy entire configuration file contents to the terminal's input and click **Send**
 6. You should see a messsage from the controller if the configuration was loaded successfully
 
