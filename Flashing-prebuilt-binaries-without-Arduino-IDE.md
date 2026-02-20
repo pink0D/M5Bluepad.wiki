@@ -22,9 +22,9 @@ The image can be flashed to the controller just using a web-based [ESPWebTool](h
 5. Select the downloaded image file and start flashing
 6. Reboot and reconnect the controller after flashing
 
-<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/b6c73063-ef90-4db9-b2d2-0a2926451e8a" />
-<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/966c241e-a8a7-452a-b591-2a1f6d96fad0" />
-<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/efce7e5e-9d17-43cc-b79b-3f486b102d21" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/b6c73063-ef90-4db9-b2d2-0a2926451e8a" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/966c241e-a8a7-452a-b591-2a1f6d96fad0" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/efce7e5e-9d17-43cc-b79b-3f486b102d21" />
 
 
 
