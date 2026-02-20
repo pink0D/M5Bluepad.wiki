@@ -62,7 +62,7 @@ Configuration can be uploaded to the controller through serial port using a web-
 
 # Configuration with WebConfig
 
-MK40Adapter and MK60Adapter support configuration by using web-based application. After flashing the binaries, use your browser and navigate to the following pages:
+MK40Adapter and MK60Adapter support configuration by using a web-based application. After flashing the binaries, use your browser and navigate to the following pages:
 * [MK40WebConfig](https://pink0d.github.io/MK40WebConfig/) for MK 4.0 adapter
 * [MK60WebConfig](https://pink0d.github.io/MK60WebConfig/) for MK 6.0 adapter
 
@@ -70,7 +70,7 @@ MK40Adapter and MK60Adapter support configuration by using web-based application
 2. Make changes to the configuration
 3. Click **Update device** to upload the configuration
 
-The WebConfig tool was created with AI-tools without proper debugging, so it is currently very unstable and sometimes things do not work for the first time. If you get any error messages, just retry. It is also possible to make a configuration and save it to a file, then upload the file using [Serial Terminal](https://terminal.spacehuhn.com/) as described above. **====JSON START====** and **====JSON END====** need to be added manually before sending the config to the controller.
+The WebConfig was created with AI-tools without proper debugging, so it is currently very unstable and sometimes things do not work for the first time. If you get any error messages, just retry. It is also possible to make a configuration and save it to a file, then upload the file using [Serial Terminal](https://terminal.spacehuhn.com/) as described above. **====JSON START====** and **====JSON END====** need to be added manually before sending the config to the controller.
 
 
 
