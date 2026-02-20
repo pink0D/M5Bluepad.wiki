@@ -27,7 +27,7 @@ A Power Functions extension cable is used to connect the power supply from the M
 <img width="400" height="304" alt="image" src="https://github.com/user-attachments/assets/19485735-9ccd-4e59-baa5-6bd10e620ac5" />
 
 # Flashing prebuilt binaries without coding
-[wiki link](https://github.com/pink0D/M5Bluepad/wiki/Flashing-prebuilt-binaries-without-Arduino-IDE)
+It is possible to flash the prebuilt binaries to the M5 Atom controller without installing Arduino IDE and without coding any sketches: [wiki link](https://github.com/pink0D/M5Bluepad/wiki/Flashing-prebuilt-binaries-without-Arduino-IDE)
 
 # Arduino IDE setup (coding)
 
