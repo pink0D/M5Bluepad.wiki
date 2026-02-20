@@ -26,7 +26,7 @@ The image can be flashed to the controller using just a web-based [ESPWebTool](h
 <img alt="image" src="https://github.com/user-attachments/assets/966c241e-a8a7-452a-b591-2a1f6d96fad0" />
 <img alt="image" src="https://github.com/user-attachments/assets/efce7e5e-9d17-43cc-b79b-3f486b102d21" />
 
-# Configuration through the serial terminal
+# Configuration with the serial terminal
 
 Configuration can be uploaded to the controller through serial port using a web-based [Serial Terminal](https://terminal.spacehuhn.com/)
 
@@ -54,10 +54,23 @@ Configuration can be uploaded to the controller through serial port using a web-
 4. Set the baud rate to 115200 in [Serial Terminal](https://terminal.spacehuhn.com/) and **Connect** to the controller
 5. Copy entire configuration file contents to the terminal's input and click **Send**
 6. You should see a messsage from the controller if the configuration was loaded successfully
+7. Reboot the controller and then it's ready to be used
 
 <img alt="image" src="https://github.com/user-attachments/assets/71bdf3a5-ed5d-4890-a88a-51ff1c5621ef" />
 <img alt="image" src="https://github.com/user-attachments/assets/5857979a-c954-492b-acd3-a127bc264047" />
 <img alt="image" src="https://github.com/user-attachments/assets/17b308a2-5ff9-4617-9c22-2343590c95c9" />
+
+# Configuration with WebConfig
+
+MK40Adapter and MK60Adapter support configuration by using web-based application. After flashing the binaries, use your browser and navigate to the following pages:
+* [MK40WebConfig](https://pink0d.github.io/MK40WebConfig/) for MK 4.0 adapter
+* [MK60WebConfig](https://pink0d.github.io/MK60WebConfig/) for MK 6.0 adapter
+
+1. Click **Connect** to establish a connection to the controller and read it's current configuration
+2. Make changes to the configuration
+3. Click **Update device** to upload the configuration
+
+The WebConfig tool was created with AI-tools without proper debugging, so it is currently very unstable and sometimes things do not work for the first time. If you get any error messages, just retry. It is also possible to make a configuration and save it to a file, then upload the file using [Serial Terminal](https://terminal.spacehuhn.com/) as described above. **====JSON START====** and **====JSON END====** need to be added manually before sending the config to the controller.
 
 
 
