@@ -34,6 +34,7 @@ Configuration can be uploaded to the controller through serial port using a web-
 2. Download configuration template:
 * for HDriver-WebConfig, use [config.json](https://github.com/pink0D/M5Bluepad/blob/main/examples/WebConfig/HDriverWebConfig/config.json) from the example
 3. Using any text editor, copy all contents from the template (**including header and footer**) and edit the config. Below are the parameters for HDriver-WebConfig:
+
 | Parameter | Description |
 |---|---|
 | motorMinPWM | Minimum motor duty cycle (0-100), 25 is the default value |
