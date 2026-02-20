@@ -38,13 +38,13 @@ Configuration can be uploaded to the controller through serial port using a web-
 | Parameter | Description |
 |---|---|
 | motorMinPWM | Minimum motor duty cycle (0-100), 25 is the default value |
-| motorInvert | Invert motor rotation (**true** or ** false**) |
-| motorBrake | Enable motor braking with left trigger (**true** or ** false**) |
+| motorInvert | Invert motor rotation (**true** or **false**) |
+| motorBrake | Enable motor braking with left trigger (**true** or **false**) |
 | servoMaxAngle | Max servo rotation angle in each direction (0-180), 90 is the default value for a 180-servo |
-| servoInvert | Invert servo rotation (**true** or ** false**) |
+| servoInvert | Invert servo rotation (**true** or **false**) |
 | simpleMode | Default mode (**false**): left stick to steer, right trigger to accelerate, hold R1 or Triangle to reverse while accelerating. Simple mode (**true**): left stick up/down to control motor direction, right stick left/right to control the servo. The mode can be also swithed by pressing L2+R2 simultaneously |
-| autoPowerOn | Power on the controlled when the battery is connected (**true** or ** false**). If set to false, click M5 Atom button to wake up the controller |
-| autoPairing | Start bluetooth pairing after startup (**true** or ** false**) |
+| autoPowerOn | Power on the controlled when the battery is connected (**true** or **false**). If set to false, click M5 Atom button to wake up the controller |
+| autoPairing | Start bluetooth pairing after startup (**true** or **false**) |
 | wifiSSID | WiFi connection SSID |
 | wifiPassword | WiFi connection password |
 | botToken | Telegram bot token for sending notifications if the battery is left connected after 30 minutes. This function is unstable - **always disconnect the battery if the controller is not used!** |
