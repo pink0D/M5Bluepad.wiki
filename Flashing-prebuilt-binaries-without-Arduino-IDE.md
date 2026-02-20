@@ -1,0 +1,31 @@
+# Overview
+
+It is possible to flash the prebuilt binaries to the M5 Atom controller without installing Arduino IDE and without coding any sketches. Prebuilt binaries provide basic functionality for RC control with some customization through web-based tools.
+
+# Downloading prebuilt binaries
+
+Prebuilt binaries can be downloaded from [M5Bluepad releases](https://github.com/pink0D/M5Bluepad/releases).
+
+| Image | Description |
+|---|---|
+| HDriver-WebConfig | Power Functions motor connected directly to HDriver base + GeekServo + 2S/3S battery ([link](https://github.com/pink0D/M5Bluepad/wiki/Attaching-Power-Functions-motor-to-M5Stack-Atomic-HDriver-Base)) | 
+| MK40Adapter-WebConfig | Mould King Power Moduel 4.0 + GeekServo ([link](https://github.com/pink0D/M5Bluepad/wiki/Controlling-Mould-King-modules-and-GeekServo-with-ESP32)) | 
+| MK60Adapter-WebConfig | Mould King Power Moduel 6.0 + GeekServo ([link](https://github.com/pink0D/M5Bluepad/wiki/Controlling-Mould-King-modules-and-GeekServo-with-ESP32)) | 
+
+# Flashing the image
+
+The image can be flashed to the controller just using a web-based [ESPWebTool](https://esptool.spacehuhn.com/).
+1. Connect the controller to the USB port on your desktop
+2. Make sure the baud rate is set to 115200 (click the settings icon under the Connect button)
+3. Click Connect and select the port which the controller is connected to
+4. Leave just one row in the partition table so the configuration matches the screenshot (**the offset must be set to 0**)
+5. Select the downloaded image file and start flashing
+6. Reboot and reconnect the controller after flashing
+
+<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/b6c73063-ef90-4db9-b2d2-0a2926451e8a" />
+<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/966c241e-a8a7-452a-b591-2a1f6d96fad0" />
+<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/efce7e5e-9d17-43cc-b79b-3f486b102d21" />
+
+
+
+
