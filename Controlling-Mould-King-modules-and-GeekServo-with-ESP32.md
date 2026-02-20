@@ -26,7 +26,10 @@ A Power Functions extension cable is used to connect the power supply from the M
 
 <img width="400" height="304" alt="image" src="https://github.com/user-attachments/assets/19485735-9ccd-4e59-baa5-6bd10e620ac5" />
 
-# Arduino IDE setup
+#Flashing prebuilt binaries without coding
+[wiki link](https://github.com/pink0D/M5Bluepad/wiki/Flashing-prebuilt-binaries-without-Arduino-IDE)
+
+# Arduino IDE setup (coding)
 
 1. Install boards and libraries in Arduino IDE ([wiki](https://github.com/pink0D/M5Bluepad/wiki/Arduino-IDE-configuration))
 2. Download and install the latest release of the [MouldKingino](https://github.com/pink0D/MouldKingino/releases) library
