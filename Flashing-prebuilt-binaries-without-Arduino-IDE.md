@@ -33,7 +33,10 @@ Configuration can be uploaded to the controller through serial port using a web-
 1. Connect the controller to the USB port on your desktop
 2. Download configuration template:
 * for HDriver-WebConfig, use [config.json](https://github.com/pink0D/M5Bluepad/blob/main/examples/WebConfig/HDriverWebConfig/config.json) from the example
-3. Using any text editor, copy all contents from the template (**including header and footer**) and edit the config. Below are the parameters for HDriver-WebConfig:
+3. Using any text editor, copy all contents from the template (**including header and footer**) and edit the config. Below are the parameters for HDriver-WebConfig
+4. Set the baud rate to 115200 in [Serial Terminal](https://terminal.spacehuhn.com/) and **Connect** to the controller
+5. Copy entire configuration file contents to the terminal's input and click **Send**
+6. You should see a messsage from the controller if the configuration was loaded successfully
 
 | Parameter | Description |
 |---|---|
@@ -50,10 +53,6 @@ Configuration can be uploaded to the controller through serial port using a web-
 | botToken | Telegram bot token for sending notifications if the battery is left connected after 30 minutes. This function is unstable - **always disconnect the battery if the controller is not used!** |
 | chatId | Telegram chat id ([read more about creating Telegram bots](https://randomnerdtutorials.com/telegram-esp32-motion-detection-arduino/)) |
 | deviceName | Device name to be used in Telegram notifications |
-
-4. Set the baud rate to 115200 in [Serial Terminal](https://terminal.spacehuhn.com/) and **Connect** to the controller
-5. Copy entire configuration file contents to the terminal's input and click **Send**
-6. You should see a messsage from the controller if the configuration was loaded successfully
 
 <img alt="image" src="https://github.com/user-attachments/assets/71bdf3a5-ed5d-4890-a88a-51ff1c5621ef" />
 <img alt="image" src="https://github.com/user-attachments/assets/5857979a-c954-492b-acd3-a127bc264047" />
