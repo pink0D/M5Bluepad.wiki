@@ -39,8 +39,9 @@ Configuration can be uploaded to the controller through serial port using a web-
 5. Copy entire configuration file contents to the terminal's input and click **Send**
 6. You should see a messsage from the controller if the configuration was loaded successfully
 
-<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/71bdf3a5-ed5d-4890-a88a-51ff1c5621ef" />
-<img width="1191" height="827" alt="image" src="https://github.com/user-attachments/assets/17b308a2-5ff9-4617-9c22-2343590c95c9" />
+<img alt="image" src="https://github.com/user-attachments/assets/71bdf3a5-ed5d-4890-a88a-51ff1c5621ef" />
+<img alt="image" src="https://github.com/user-attachments/assets/5857979a-c954-492b-acd3-a127bc264047" />
+<img alt="image" src="https://github.com/user-attachments/assets/17b308a2-5ff9-4617-9c22-2343590c95c9" />
 
 
 
