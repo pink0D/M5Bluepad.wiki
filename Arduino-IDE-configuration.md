@@ -40,12 +40,10 @@ The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) and [Adafruit NeoP
 The **M5Bluepad** and **MouldKingino** libraries need to be copied to your workspace manually:
 
 1. Download latest library versions from GitHub
-[https://github.com/pink0D/M5Bluepad/releases](https://github.com/pink0D/M5Bluepad/releases)
-[https://github.com/pink0D/MouldKingino/releases](https://github.com/pink0D/MouldKingino/releases)
-
+- https://github.com/pink0D/M5Bluepad/releases
+- https://github.com/pink0D/MouldKingino/releases
 2. Use *Sketch->Include Library->Add .ZIP Library* menu to add all custom libraries to your workspace
-
-3. (Optional) Restart the **Arduino IDE** if you don't see the new library examples in later steps
+3. (Optional) Restart the **Arduino IDE** if you don't see new library examples in next step
 
 # Compile test sketch 
 
