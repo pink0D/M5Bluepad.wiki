@@ -2,7 +2,7 @@
 
 [Sketch example](https://github.com/pink0D/M5Bluepad/blob/main/examples/HDriverBase/HDriverBase.ino)
 
-[Ready to use firmware featuring Web Config UI over WiFi ](https://github.com/pink0D/M5Bluepad/wiki/Flashing-prebuilt-binaries-without-Arduino-IDE)
+[Ready-to-use firmware featuring Web Config UI over WiFi ](https://github.com/pink0D/M5Bluepad/wiki/Flashing-prebuilt-binaries-without-Arduino-IDE)
 
 To connect a Power Functions motor to the Atomic HDriver Base you will need to make some wire connections.
 
