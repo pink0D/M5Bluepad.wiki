@@ -2,7 +2,7 @@
 
 # Atom Lite + Atomic Motion Base
 
-<a href="https://postimg.cc/QBHNP1GQ" target="_blank"><img src="https://i.postimg.cc/QBHNP1GQ/IMG-1619.jpg" alt="IMG-1619"></a>
+[![Alt text](assets/photo/t10.jpg)](assets/photo/f10.jpg)
 
 | Motor type | Max connected motors | Voltage | Max current |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ Total 9x motors can be attached and controlled. Every motor has independent cont
 
 # Atom Lite + Atomic Motion Base + Unit 8Servos
 
-<a href='https://postimg.cc/d7QBRRrG' target='_blank'><img src='https://i.postimg.cc/d7QBRRrG/IMG-1677.jpg' alt='IMG-1677'></a>
+[![Alt text](assets/photo/t11.jpg)](assets/photo/f11.jpg)
 
 | Motor type | Max connected motors | Voltage | Max current |
 | :--- | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ Total 14x motors can be attached and controlled. Every motor has independent con
 
 # Atom Lite + Atomic HDriver Base + External battery
 
-<a href='https://postimg.cc/kVfRLcym' target='_blank'><img src='https://i.postimg.cc/kVfRLcym/IMG-1678.jpg' alt='IMG-1678'></a>
+[![Alt text](assets/photo/t12.jpg)](assets/photo/f12.jpg)
 
 | Motor type | Max connected motors | Voltage | Max current |
 | :--- | :--- | :--- | :--- |
