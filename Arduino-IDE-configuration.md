@@ -25,7 +25,12 @@ Next, install ESP32 and Bluepad32 boards using the Board Manager:
 
 ## Common libraries
 
-The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) and [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) libraries can be installed using Library Manager:
+Most libraries can be installed using Library Manager:
+- ESP32Servo
+- Adafruit NeoPixel
+- UniversalTelegramBot
+- ArduinoJson
+- M5Atomic-Motion
 
 1. Navigate to Library Manager in the left sidebar
 2. Type *ESP32Servo* in the search box
@@ -39,7 +44,7 @@ The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) and [Adafruit NeoP
 
 The **M5Bluepad** and **MouldKingino** libraries need to be copied to your workspace manually:
 
-1. Download latest library versions from GitHub
+1. Download **ZIP archives** for latest library versions from GitHub
 - https://github.com/pink0D/M5Bluepad/releases
 - https://github.com/pink0D/MouldKingino/releases
 2. Use *Sketch->Include Library->Add .ZIP Library* menu to add all custom libraries to your workspace
