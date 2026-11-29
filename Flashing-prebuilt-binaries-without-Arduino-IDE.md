@@ -124,6 +124,17 @@ Use **Profiles** to save and restore named configurations for channels.
 
 *Deep sleep and Telegram Bot are not required to be used when the controller is powered from the Mould King module.*
 
+# LED color statuses
+
+| Image | Description |
+|---|---|
+| $\color{green}{\text{Green}}$ | Controller started |
+| $\color{blue}{\text{Blue (flashing)}}$ | Pairing mode |
+| $\color{blue}{\text{Blue}}$ | Gamepad connected |
+| $\color{purple}{\text{Purple (flashing)}}$ | WiFi mode active |
+| $\color{red}{\text{Red}}$ | HDriver fault (overcurrent) |
+| $\color{orange}{\text{Yellow (flashing)}}$ | HDriver fault (overcurrent) |
+
 # Custom firmware
 
 If you need more advanced functions for your controller, please consider further information
