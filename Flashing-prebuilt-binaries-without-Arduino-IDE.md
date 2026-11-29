@@ -46,7 +46,7 @@ Another way to enter WiFi mode is to hold the button pressed and reboot the Atom
 
 # Resetting controller settings
 
-If you get any problems after updating controller's settings, you can wipe all configuration by holding the button for 10 seconds during startup. White LED blinking indicates that the device has been reset and it will reboot with default settings. (the firmware itself is not erased).
+If you get any problems after updating controller's settings, you can wipe all configuration by holding the button for 10 seconds during startup. White LED blinking indicates that the device has been reset and it will reboot with default settings. The firmware itself is not erased.
 
 # Changing WiFi settings
 
