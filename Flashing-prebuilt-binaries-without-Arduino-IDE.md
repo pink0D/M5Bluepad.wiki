@@ -52,6 +52,8 @@ If you get any problems after updating controller's settings, you can wipe all c
 
 Navigate to the **WiFi** tab to change the connection settings. Multiple WiFi networks can be added so the ESP32 connects to an existing network eliminating the need to change the smartphone's WiFi connection. If ESP32 can't connect to the networks from the specified list, then it starts its own Access Point. The name and password for the AP can be adjusted. 
 
+When **Auto start WiFi** option is selected, WiFi will start even if the button is not pressed during controller startup. This option is automatically turned on each time WiFi settings are updated.
+
 Click **Save** to update settings. The controller will reboot to apply new network settings.
 
 ![image](assets/web/web5.png)
