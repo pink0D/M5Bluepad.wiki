@@ -133,7 +133,7 @@ Use **Profiles** to save and restore named configurations for channels.
 | $\color{blue}{\text{Blue}}$ | Gamepad connected |
 | $\color{purple}{\text{Purple (flashing)}}$ | WiFi mode active |
 | $\color{red}{\text{Red}}$ | HDriver fault (overcurrent) |
-| $\color{orange}{\text{Yellow (flashing)}}$ | HDriver fault (overcurrent) |
+| $\color{yellow}{\text{Yellow (flashing)}}$ | Battery low |
 
 # Custom firmware
 
