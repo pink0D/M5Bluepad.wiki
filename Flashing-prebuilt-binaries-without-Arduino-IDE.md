@@ -8,7 +8,7 @@ Prebuilt binaries can be downloaded from [M5Bluepad releases](https://github.com
 
 | Image | Description |
 |---|---|
-| HDriver-WebConfig | Universal firmware for [**Atom-Lite**](https://docs.m5stack.com/en/core/ATOM%20Lite) and [**Atomic HDriver Base**](https://docs.m5stack.com/en/atom/Atomic%20H-Driver%20Base) combo<br>Supports both [direct connection of Power Functions motor to HDriver base](https://github.com/pink0D/M5Bluepad/wiki/Attaching-Power-Functions-motor-to-M5Stack-Atomic-HDriver-Base)) and [Mould King adapter setup](https://github.com/pink0D/M5Bluepad/wiki/Controlling-Mould-King-modules-and-GeekServo-with-ESP32)| 
+| AtomLite-HDriverBase-Webconfig | Universal firmware for [**Atom-Lite**](https://docs.m5stack.com/en/core/ATOM%20Lite) and [**Atomic HDriver Base**](https://docs.m5stack.com/en/atom/Atomic%20H-Driver%20Base) combo<br><br>Supports both [direct connection of Power Functions motor to HDriver base](https://github.com/pink0D/M5Bluepad/wiki/Attaching-Power-Functions-motor-to-M5Stack-Atomic-HDriver-Base) and [Mould King adapter setup](https://github.com/pink0D/M5Bluepad/wiki/Controlling-Mould-King-modules-and-GeekServo-with-ESP32)| 
 
 # Flashing the image
 
@@ -16,7 +16,7 @@ Connect the controller to the USB port on your desktop.
 
 Make sure there are no external connections to the controller for now. 
 
-HDriver base, Mould King, GeekServo and the battery unit should be connected later.
+HDriver base, Mould King module, GeekServo and the battery unit should be connected later.
 
 1. Flash the image to the controller using a web-based [ESPWebTool](https://esptool.spacehuhn.com/)
 2. Set the baud rate to 115200 (click the settings icon under the Connect button)
@@ -37,7 +37,7 @@ Now you can assembly the controller with other required components.
 2. When the controller is started for the first time, it automatically gets into WiFi mode
 3. To enter WiFi mode for a controller which was previously set up, **press and hold the button on top of the Atom-Lite** while starting the controller until Atom's LED makes 3x $\color{purple}{\text{purple}}$ blinks.
 Another way to enter WiFi mode is to hold the button pressed and reboot the Atom-Lite with a reset button on its side.
-4. Use a smartphone or any other device to connect to controller's WiFi Access point which has no password by default
+4. Use a smartphone or any other device to connect to controller's WiFi Access Point which has **no password by default**
 5. After connecting to WiFi, launch the browser and navigate to the Web Config UI using controller's default hostname **m5bluepad.local**
 6. (Optional) Add a homescreen shortcut for quickly launching the config UI next time
 
