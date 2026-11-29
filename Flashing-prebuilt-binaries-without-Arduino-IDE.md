@@ -62,6 +62,8 @@ Click **Save** to update settings. The controller will reboot to apply new netwo
 
 Press and hold the controller's button until it starts flashing blue. This indicates pairing mode: turn on your controller and pair it with ESP32. The blue LED means the connection has been established.
 
+When controller is connected, pressing Options (Menu) button also activates WiFi mode.
+
 To reset bluetooth pairing, press and hold the button until the LED flashes white.
 
 # Mould King adapter configuration
