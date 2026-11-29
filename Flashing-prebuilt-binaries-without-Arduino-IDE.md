@@ -42,6 +42,7 @@ Another way to enter WiFi mode is to hold the button pressed and reboot the Atom
 6. (Optional) Add a homescreen shortcut for quickly launching the config UI next time
 
 ![image](assets/web/web4.png)
+![image](assets/web/web12.png)
 
 # Resetting controller settings
 
@@ -49,13 +50,15 @@ If you get any problems after updating controller's settings, you can wipe all c
 
 # Changing WiFi settings
 
-Navigate to the **WiFi** tab to change the connection settings. Multiple WiFi networks can be added so the ESP32 connects to an existing network eliminating the need to change the smartphone's WiFi connection. If ESP32 can't connect to the networks from the specified list, then it starts its own Access Point. The name and password for the AP can be adjusted. Click **Save** to update settings. The controller will reboot to apply new network settings.
+Navigate to the **WiFi** tab to change the connection settings. Multiple WiFi networks can be added so the ESP32 connects to an existing network eliminating the need to change the smartphone's WiFi connection. If ESP32 can't connect to the networks from the specified list, then it starts its own Access Point. The name and password for the AP can be adjusted. 
+
+Click **Save** to update settings. The controller will reboot to apply new network settings.
 
 ![image](assets/web/web5.png)
 
 # Controller connection
 
-Press and hold the controller's button until it starts flashing blue. This indicated pairing mode: power on your controller and pair it with ESP32. The blue LED means the connection has been established.
+Press and hold the controller's button until it starts flashing blue. This indicates pairing mode: turn on your controller and pair it with ESP32. The blue LED means the connection has been established.
 
 To reset bluetooth pairing, press and hold the button until the LED flashes white.
 
@@ -102,7 +105,7 @@ Set **Servo units** to **angles** so the servo's neutral position and max rotati
 
 # Extensions
 
-![image](assets/web/web9.png)
+![image](assets/web/web10.png)
 ![image](assets/web/web11.png)
 
 The **Ext** tab allows to configure the other options for the controller.
@@ -124,5 +127,5 @@ If you need more advanced functions for your controller, please consider further
 - [Arduino IDE configuration](https://github.com/pink0D/M5Bluepad/wiki/Arduino-IDE-configuration)
 - [M5Bluepad Examples](https://github.com/pink0D/M5Bluepad/tree/main/examples)
 - [WebConfig sketch](https://github.com/pink0D/M5Bluepad/blob/main/examples/WebConfig/WebConfig.ino)
-- [WebConfig react app](https://github.com/pink0D/UniConfigWeb))
+- [WebConfig react app](https://github.com/pink0D/UniConfigWeb)
 
