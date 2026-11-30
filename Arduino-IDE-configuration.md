@@ -50,6 +50,8 @@ The **M5Bluepad** and **MouldKingino** libraries need to be copied to your works
 2. Use *Sketch->Include Library->Add .ZIP Library* menu to add all custom libraries to your workspace
 3. (Optional) Restart the **Arduino IDE** if you don't see new library examples in next step
 
+![image](assets/ide/ide7.png)
+
 # Compile test sketch 
 
 Once you've installed boards and libraries, you can compile a test sketch to check that your Arduino IDE setup is correct.
