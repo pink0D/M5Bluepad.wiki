@@ -68,7 +68,7 @@ To reset bluetooth pairing, press and hold the button until the LED flashes whit
 
 # Mould King adapter configuration
 
-Select type of the Mould King module to be controlled by the adapter.
+Select type of the Mould King module to be controlled by the adapter. You can disable MK control if you don't need to connect it (when [using only the HDriver](https://github.com/pink0D/M5Bluepad/wiki/Attaching-Power-Functions-motor-to-M5Stack-Atomic-HDriver-Base)).
 
 Click **Save** button to apply settings. When the module type changes, the controller automatically initiates the connection with Mould King module. For a successfull connection, the MK module needs to be in pairing mode. In case the connection is not established, reboot the controller so the MK module and the controller are started at the same time.
 
