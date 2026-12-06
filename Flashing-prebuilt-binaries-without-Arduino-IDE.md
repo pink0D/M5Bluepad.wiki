@@ -41,7 +41,7 @@ Another way to enter WiFi mode is to hold the button pressed and reboot Atom-Lit
 5. After connecting to WiFi, launch the browser and navigate to the Web Config UI using controller's default hostname **m5bluepad.local**
 6. (Optional) Add a homescreen shortcut for quickly launching the config UI next time
 
-*WiFi connection might be unstable, sometimes several attemts are needed to connect to ESP32's Access Point and to load the web app.*
+*WiFi connection might be unstable, sometimes several attempts are needed to connect to ESP32's Access Point and to load the web app.*
 
 ![image](assets/web/web4.png)
 ![image](assets/web/web12.png)
