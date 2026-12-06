@@ -105,7 +105,7 @@ The **HDriver** channels has some additional settings.
 
 There are two ways to adjust servo channels parameters.
 
-Set **Servo units** to **angles** so the servo's neutral position and max rotation are entered in degrees.
+Set **Servo units** to **angle** so the servo's neutral position and max rotation are entered in degrees.
 
 **Micros** option allows to set the pulse range direcly is *us*. For example, 500..2500 range makes the servo rotate &plusmn;180
 
