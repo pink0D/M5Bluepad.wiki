@@ -9,7 +9,7 @@ Prebuilt binaries can be downloaded from [M5Bluepad releases](https://github.com
 | Image | Description | Default WiFi Settings |
 |---|---|---|
 | AtomLite-HDriverBase-WebConfig | Universal firmware for [**Atom-Lite**](https://docs.m5stack.com/en/core/ATOM%20Lite) and [**Atomic HDriver Base**](https://docs.m5stack.com/en/atom/Atomic%20H-Driver%20Base) combo<br><br>Supports both [direct connection of Power Functions motor to HDriver base](https://github.com/pink0D/M5Bluepad/wiki/Attaching-Power-Functions-motor-to-M5Stack-Atomic-HDriver-Base) and [Mould King adapter setup](https://github.com/pink0D/M5Bluepad/wiki/Controlling-Mould-King-modules-and-GeekServo-with-ESP32)| SSID: M5BLUEPAD<br> Hostname: m5bluepad.local |
-| GeekShield-MK-WebConfig | [GeekShield MK](https://github.com/pink0D/GeekShield) firmware | SSID: MKGEEK<br> Hostname: mkgeek.local|
+| GeekShield-MK-WebConfig | **[GeekShield MK](https://github.com/pink0D/GeekShield/wiki/GeekShield-MK)** firmware | SSID: MKGEEK<br> Hostname: mkgeek.local|
 
 # Flashing the image
 
