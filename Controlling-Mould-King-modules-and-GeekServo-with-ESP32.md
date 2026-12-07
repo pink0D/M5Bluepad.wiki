@@ -43,7 +43,7 @@ It's possible to make a smaller version of the adapter using [Atomic DIY Proto K
 
 Generally, any ESP32 board can be used. The ESP32 chip needs to support Bluetooth Classic so it can connect to a gamepad. A list of supported chips can be found [here](https://github.com/pink0D/M5Bluepad). 
 
-[GeekShield MK](https://github.com/pink0D/GeekShield) is a custom PCB-shield for ESP32 DevKit V1 which features same functionality as described above in a single DIY module.
+[GeekShield MK](https://github.com/pink0D/GeekShield) is a custom PCB shield for ESP32 DevKit V1 which features same functionality described here in a single DIY module.
 
 [![Alt text](assets/photo/p10.jpg)](assets/photo/pcb10.jpg)
 [![Alt text](assets/photo/p11.jpg)](assets/photo/pcb11.jpg)
